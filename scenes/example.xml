@@ -1,0 +1,70 @@
+<mujoco model="Rover and parcel">
+  <compiler angle="degree"/>
+  <option timestep="0.001" gravity="0 0 -9.81"/>
+  <statistic center="0.20 0 0.09" extent="1.10"/>
+  <visual>
+    <global azimuth="120" elevation="-20"/>
+    <headlight ambient="0.5 0.5 0.5"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1=".28 .46 .64" rgb2=".83 .90 .99" width="128" height="512"/>
+    <texture name="grid" type="2d" builtin="checker" rgb1=".31 .39 .51" rgb2=".39 .48 .6" width="256" height="256"/>
+    <material name="tiles" texture="grid" texrepeat="5 5" texuniform="true"/>
+    <material name="teal" rgba=".02 .6 .58 1"/>
+    <material name="ink" rgba=".055 .10 .16 1"/>
+    <material name="shell" rgba=".96 .95 .88 1"/>
+  </asset>
+  <default>
+    <default class="trim">
+      <geom contype="0" conaffinity="0" mass="0"/>
+    </default>
+    <default class="tire">
+      <geom type="cylinder" size=".047 .016" euler="90 0 0" mass=".06" material="ink"/>
+      <joint type="hinge" axis="0 1 0" damping=".02"/>
+    </default>
+  </default>
+  <worldbody>
+    <light pos="-1 -1 2" dir=".45 .45 -1" diffuse=".74 .74 .74"/>
+    <geom name="floor" type="plane" size="2 2 .05" material="tiles"/>
+    <!-- +x is forward. Positions are in metres and masses in kilograms. -->
+    <body name="rover" pos="0 0 0.048">
+      <freejoint/>
+      <geom type="box" size=".111 .076 .028" pos="0 0 .020" material="teal" mass=".50"/>
+      <geom type="box" size=".087 .067 .031" pos=".01 0 .071" material="shell" mass=".16"/>
+      <geom class="trim" type="box" size=".009 .057 .021" pos=".098 0 .072" material="ink"/>
+      <geom class="trim" type="sphere" size=".009" pos=".106 -.03 .074" rgba=".4 1 1 1"/>
+      <geom class="trim" type="sphere" size=".009" pos=".106 .03 .074" rgba=".4 1 1 1"/>
+      <body name="front_left" pos=".071 .093 0">
+        <joint name="fl" class="tire"/>
+        <geom class="tire"/>
+        <geom class="trim" type="cylinder" size=".024 .003" euler="90 0 0" pos="0 .017 0" material="teal"/>
+      </body>
+      <body name="front_right" pos=".071 -.093 0">
+        <joint name="fr" class="tire"/>
+        <geom class="tire"/>
+        <geom class="trim" type="cylinder" size=".024 .003" euler="90 0 0" pos="0 -.017 0" material="teal"/>
+      </body>
+      <body name="rear_left" pos="-.071 .093 0">
+        <joint name="rl" class="tire"/>
+        <geom class="tire"/>
+        <geom class="trim" type="cylinder" size=".024 .003" euler="90 0 0" pos="0 .017 0" material="teal"/>
+      </body>
+      <body name="rear_right" pos="-.071 -.093 0">
+        <joint name="rr" class="tire"/>
+        <geom class="tire"/>
+        <geom class="trim" type="cylinder" size=".024 .003" euler="90 0 0" pos="0 -.017 0" material="teal"/>
+      </body>
+    </body>
+    <!-- Target centre, not the distance from the bumper. -->
+    <body name="target" pos="0.50 0 0.25">
+      <freejoint/>
+      <geom name="parcel" type="box" size=".04 .04 .04" mass="0.20" rgba="1 .22 .07 1"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor joint="fl" ctrlrange="-1 1"/>
+    <motor joint="fr" ctrlrange="-1 1"/>
+    <motor joint="rl" ctrlrange="-1 1"/>
+    <motor joint="rr" ctrlrange="-1 1"/>
+  </actuator>
+</mujoco>

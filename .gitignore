@@ -1,0 +1,9 @@
+.venv/
+outputs/
+__pycache__/
+my_env/
+scenes/my_scene.xml
+mujoco-sampler/my_room.xml
+.ipynb_checkpoints/
+MUJOCO_LOG.TXT
+.DS_Store

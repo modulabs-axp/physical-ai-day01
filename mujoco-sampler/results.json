@@ -1,0 +1,82 @@
+[
+  {
+    "file": "kitchen_hammer.xml",
+    "room": "주방",
+    "object": "망치",
+    "source": "Cole_Hardware_Hammer_Black",
+    "body": "hammer",
+    "kg": 0.45,
+    "first_contact_s": 0.144,
+    "final_z_m": 0.79826
+  },
+  {
+    "file": "kitchen_driver.xml",
+    "room": "주방",
+    "object": "십자드라이버",
+    "source": "Craftsman_Grip_Screwdriver_Phillips_Cushion",
+    "body": "driver",
+    "kg": 0.13,
+    "first_contact_s": 0.144,
+    "final_z_m": 0.80018
+  },
+  {
+    "file": "kitchen_truck.xml",
+    "room": "주방",
+    "object": "소방차 장난감",
+    "source": "FIRE_TRUCK",
+    "body": "truck",
+    "kg": 0.18,
+    "first_contact_s": 0.144,
+    "final_z_m": 0.79911
+  },
+  {
+    "file": "kitchen_dino.xml",
+    "room": "주방",
+    "object": "공룡 장난감",
+    "source": "Dino_3",
+    "body": "dino",
+    "kg": 0.1,
+    "first_contact_s": 0.144,
+    "final_z_m": 0.79934
+  },
+  {
+    "file": "living_room_hammer.xml",
+    "room": "거실",
+    "object": "망치",
+    "source": "Cole_Hardware_Hammer_Black",
+    "body": "hammer",
+    "kg": 0.45,
+    "first_contact_s": 0.144,
+    "final_z_m": 0.43511
+  },
+  {
+    "file": "living_room_driver.xml",
+    "room": "거실",
+    "object": "십자드라이버",
+    "source": "Craftsman_Grip_Screwdriver_Phillips_Cushion",
+    "body": "driver",
+    "kg": 0.13,
+    "first_contact_s": 0.144,
+    "final_z_m": 0.43687
+  },
+  {
+    "file": "living_room_truck.xml",
+    "room": "거실",
+    "object": "소방차 장난감",
+    "source": "FIRE_TRUCK",
+    "body": "truck",
+    "kg": 0.18,
+    "first_contact_s": 0.144,
+    "final_z_m": 0.43601
+  },
+  {
+    "file": "living_room_dino.xml",
+    "room": "거실",
+    "object": "공룡 장난감",
+    "source": "Dino_3",
+    "body": "dino",
+    "kg": 0.1,
+    "first_contact_s": 0.144,
+    "final_z_m": 0.43624
+  }
+]
