@@ -1,4 +1,4 @@
-<mujoco model="living_room hammer SO-ARM100">
+<mujoco model="living_room hammer SO-101">
   <compiler angle="radian" />
   <asset>
     <texture builtin="gradient" height="256" rgb1=".9 .9 1." rgb2=".2 .3 .4" type="skybox" width="256" />
@@ -56,26 +56,37 @@
     <mesh name="model_collision_29" file="gso/Cole_Hardware_Hammer_Black/model_collision_29.obj" />
     <mesh name="model_collision_30" file="gso/Cole_Hardware_Hammer_Black/model_collision_30.obj" />
     <mesh name="model_collision_31" file="gso/Cole_Hardware_Hammer_Black/model_collision_31.obj" />
-    <material name="white" rgba="1 1 1 1" />
-    <material name="black" rgba="0.1 0.1 0.1 1" />
-    <mesh name="Base" file="../robots/trs_so_arm100/assets/Base.stl" />
-    <mesh name="Base_Motor" file="../robots/trs_so_arm100/assets/Base_Motor.stl" />
-    <mesh name="Rotation_Pitch" file="../robots/trs_so_arm100/assets/Rotation_Pitch.stl" />
-    <mesh name="Rotation_Pitch_Motor" file="../robots/trs_so_arm100/assets/Rotation_Pitch_Motor.stl" />
-    <mesh name="Upper_Arm" file="../robots/trs_so_arm100/assets/Upper_Arm.stl" />
-    <mesh name="Upper_Arm_Motor" file="../robots/trs_so_arm100/assets/Upper_Arm_Motor.stl" />
-    <mesh name="Lower_Arm" file="../robots/trs_so_arm100/assets/Lower_Arm.stl" />
-    <mesh name="Lower_Arm_Motor" file="../robots/trs_so_arm100/assets/Lower_Arm_Motor.stl" />
-    <mesh name="Wrist_Pitch_Roll" file="../robots/trs_so_arm100/assets/Wrist_Pitch_Roll.stl" />
-    <mesh name="Wrist_Pitch_Roll_Motor" file="../robots/trs_so_arm100/assets/Wrist_Pitch_Roll_Motor.stl" />
-    <mesh name="Fixed_Jaw" file="../robots/trs_so_arm100/assets/Fixed_Jaw.stl" />
-    <mesh name="Fixed_Jaw_Motor" file="../robots/trs_so_arm100/assets/Fixed_Jaw_Motor.stl" />
-    <mesh name="Fixed_Jaw_Collision_1" file="../robots/trs_so_arm100/assets/Fixed_Jaw_Collision_1.stl" />
-    <mesh name="Fixed_Jaw_Collision_2" file="../robots/trs_so_arm100/assets/Fixed_Jaw_Collision_2.stl" />
-    <mesh name="Moving_Jaw" file="../robots/trs_so_arm100/assets/Moving_Jaw.stl" />
-    <mesh name="Moving_Jaw_Collision_1" file="../robots/trs_so_arm100/assets/Moving_Jaw_Collision_1.stl" />
-    <mesh name="Moving_Jaw_Collision_2" file="../robots/trs_so_arm100/assets/Moving_Jaw_Collision_2.stl" />
-    <mesh name="Moving_Jaw_Collision_3" file="../robots/trs_so_arm100/assets/Moving_Jaw_Collision_3.stl" />
+    <mesh file="../robots/robotstudio_so101/assets/waveshare_mounting_plate_so101_v2.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/sts3215_03a_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/motor_holder_so101_base_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/wrist_roll_follower_so101_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/moving_jaw_so101_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/base_motor_holder_so101_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/upper_arm_so101_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/wrist_roll_pitch_so101_v2.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/under_arm_so101_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/rotation_pitch_so101_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/motor_holder_so101_wrist_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/sts3215_03a_no_horn_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/base_so101_v2.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/moving_jaw_so101_gripper_v1.stl" maxhullvert="128" />
+    <mesh file="../robots/robotstudio_so101/assets/wrist_roll_follower_so101_camera_mount.stl" maxhullvert="128" />
+    <mesh maxhullvert="64" file="../robots/robotstudio_so101/assets/wrist_roll_follower_so101_gripper_part0_v1.stl" />
+    <mesh maxhullvert="64" file="../robots/robotstudio_so101/assets/moving_jaw_so101_gripper_part0_v1.stl" />
+    <mesh maxhullvert="64" file="../robots/robotstudio_so101/assets/moving_jaw_so101_gripper_part1_v1.stl" />
+    <material name="base_motor_holder_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="base_so101_v2_material" rgba="1 0.82 0.12 1" />
+    <material name="sts3215_03a_v1_material" rgba="0.1 0.1 0.1 1" />
+    <material name="waveshare_mounting_plate_so101_v2_material" rgba="1 0.82 0.12 1" />
+    <material name="motor_holder_so101_base_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="rotation_pitch_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="upper_arm_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="under_arm_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="motor_holder_so101_wrist_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="sts3215_03a_no_horn_v1_material" rgba="0.1 0.1 0.1 1.0" />
+    <material name="wrist_roll_pitch_so101_v2_material" rgba="1 0.82 0.12 1" />
+    <material name="wrist_roll_follower_so101_v1_material" rgba="1 0.82 0.12 1" />
+    <material name="moving_jaw_so101_v1_material" rgba="1 0.82 0.12 1" />
   </asset>
   <worldbody>
     <body name="floor" pos="0 0 0">
@@ -106,7 +117,7 @@
     <camera mode="fixed" name="birdview" pos="-0.2 0 3.0" quat="0.7071 0 0 0.7071" />
     <camera mode="fixed" name="agentview" pos="0.5 0 1.35" quat="0.653 0.271 0.271 0.653" />
     <camera mode="fixed" name="sideview" pos="-0.05651774593317116 1.2761224129427358 1.4879572214102434" quat="0.009905065491771751 0.006877963156909582 0.5912228352893879 0.806418094001364" />
-    <body name="hammer" pos="-0.25 0 0.53676" euler="0.0 0.0 1.2217304763960306">
+    <body name="hammer" pos="-0.25 0 0.44176" euler="0.0 0.0 1.2217304763960306">
       <freejoint />
       <geom material="material_0" mesh="model" type="mesh" contype="0" conaffinity="0" group="2" mass="0" />
       <geom mesh="model_collision_0" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
@@ -143,56 +154,81 @@
       <geom mesh="model_collision_31" type="mesh" group="3" rgba="0 0 0 0" density="1267.46458239" />
     </body>
     <light pos="0.5 -0.6 2.5" dir="-0.3 0.3 -1" diffuse=".29 .29 .29" specular=".2 .2 .2" />
-    <body name="Base" childclass="so_arm100" pos="-0.46 .24 0.43676">
-      <geom type="mesh" mesh="Base" class="visual" />
-      <geom type="mesh" mesh="Base_Motor" class="motor_visual" />
-      <geom type="mesh" mesh="Base" class="collision" />
-      <body name="Rotation_Pitch" pos="0 -0.0452 0.0165" quat="0.707105 0.707108 0 0">
-        <inertial pos="-9.07886e-05 0.0590972 0.031089" quat="0.363978 0.441169 -0.623108 0.533504" mass="0.119226" diaginertia="5.94278e-05 5.89975e-05 3.13712e-05" />
-        <joint name="Rotation" class="Rotation" />
-        <geom type="mesh" mesh="Rotation_Pitch" class="visual" />
-        <geom type="mesh" mesh="Rotation_Pitch_Motor" class="motor_visual" />
-        <geom type="mesh" mesh="Rotation_Pitch" class="collision" />
-        <body name="Upper_Arm" pos="0 0.1025 0.0306" euler="1.57079 0 0">
-          <inertial pos="-1.72052e-05 0.0701802 0.00310545" quat="0.50104 0.498994 -0.493562 0.50632" mass="0.162409" diaginertia="0.000213312 0.000167164 7.01522e-05" />
-          <joint name="Pitch" class="Pitch" />
-          <geom type="mesh" mesh="Upper_Arm" class="visual" />
-          <geom type="mesh" mesh="Upper_Arm_Motor" class="motor_visual" />
-          <geom type="mesh" mesh="Upper_Arm" class="collision" />
-          <body name="Lower_Arm" pos="0 0.11257 0.028" euler="-1.57079 0 0">
-            <inertial pos="-0.00339604 0.00137796 0.0768007" quat="0.701995 0.0787996 0.0645626 0.704859" mass="0.147968" diaginertia="0.000138803 0.000107748 4.84242e-05" />
-            <joint name="Elbow" class="Elbow" />
-            <geom type="mesh" mesh="Lower_Arm" class="visual" />
-            <geom type="mesh" mesh="Lower_Arm_Motor" class="motor_visual" />
-            <geom type="mesh" mesh="Lower_Arm" class="collision" />
-            <body name="Wrist_Pitch_Roll" pos="0 0.0052 0.1349" euler="-1.57079 0 0">
-              <inertial pos="-0.00852653 -0.0352279 -2.34622e-05" quat="-0.0522806 0.705235 0.0549524 0.704905" mass="0.0661321" diaginertia="3.45403e-05 2.39041e-05 1.94704e-05" />
-              <joint name="Wrist_Pitch" class="Wrist_Pitch" />
-              <geom type="mesh" mesh="Wrist_Pitch_Roll" class="visual" />
-              <geom type="mesh" mesh="Wrist_Pitch_Roll_Motor" class="motor_visual" />
-              <geom type="mesh" mesh="Wrist_Pitch_Roll" class="collision" />
-              <body name="Fixed_Jaw" pos="0 -0.0601 0" euler="0 1.57079 0">
-                <inertial pos="0.00552377 -0.0280167 0.000483583" quat="0.41836 0.620891 -0.350644 0.562599" mass="0.0929859" diaginertia="5.03136e-05 4.64098e-05 2.72961e-05" />
-                <joint name="Wrist_Roll" class="Wrist_Roll" />
-                <geom type="mesh" mesh="Fixed_Jaw" class="visual" />
-                <geom type="mesh" mesh="Fixed_Jaw_Motor" class="motor_visual" />
-                <geom type="mesh" mesh="Fixed_Jaw_Collision_1" class="collision" />
-                <geom type="mesh" mesh="Fixed_Jaw_Collision_2" class="collision" />
-                <geom class="finger_collision" name="fixed_jaw_pad_1" size="0.001 0.005 0.004" pos="0.0089 -0.1014 0" />
-                <geom class="finger_collision" name="fixed_jaw_pad_2" size="0.001 0.005 0.006" pos="0.0109 -0.0914 0" />
-                <geom class="finger_collision" name="fixed_jaw_pad_3" size="0.001 0.01 0.007" pos="0.0126 -0.0768 0" />
-                <geom class="finger_collision" name="fixed_jaw_pad_4" size="0.001 0.01 0.008" pos="0.0143 -0.0572 0" />
-                <body name="Moving_Jaw" pos="-0.0202 -0.0244 0" quat="1.34924e-11 -3.67321e-06 1 -3.67321e-06">
-                  <inertial pos="-0.00161745 -0.0303473 0.000449646" quat="0.696562 0.716737 -0.0239844 -0.0227026" mass="0.0202444" diaginertia="1.11265e-05 8.99651e-06 2.99548e-06" />
-                  <joint name="Jaw" class="Jaw" />
-                  <geom type="mesh" mesh="Moving_Jaw" class="visual" />
-                  <geom type="mesh" mesh="Moving_Jaw_Collision_1" class="collision" />
-                  <geom type="mesh" mesh="Moving_Jaw_Collision_2" class="collision" />
-                  <geom type="mesh" mesh="Moving_Jaw_Collision_3" class="collision" />
-                  <geom class="finger_collision" name="moving_jaw_pad_1" size="0.001 0.005 0.004" pos="-0.0113 -0.077 0" />
-                  <geom class="finger_collision" name="moving_jaw_pad_2" size="0.001 0.005 0.006" pos="-0.0093 -0.067 0" />
-                  <geom class="finger_collision" name="moving_jaw_pad_3" size="0.001 0.01 0.006" pos="-0.0073 -0.055 0" />
-                  <geom class="finger_collision" name="moving_jaw_pad_4" size="0.001 0.01 0.008" pos="-0.0073 -0.035 0" />
+    <body name="base" pos="-0.46 .24 0.43676" quat="0.910633 0 0 -0.413216" childclass="so101">
+      <inertial pos="0.0137179 -5.19711e-05 0.0334843" mass="0.147" fullinertia="0.000114686 0.000136117 0.000130364 -4.59787e-07 4.97151e-06 9.75275e-08" />
+      <geom type="mesh" class="visual" pos="-0.006365 -9.9e-05 -0.0024" quat="1 1 1 1" mesh="base_motor_holder_so101_v1" material="base_motor_holder_so101_v1_material" />
+      <geom type="mesh" class="visual" pos="-0.006365 0 -0.0024" quat="1 1 1 1" mesh="base_so101_v2" material="base_so101_v2_material" />
+      <geom type="mesh" class="visual" pos="0.0263353 0 0.0437" quat="1 0 0 0" mesh="sts3215_03a_v1" material="sts3215_03a_v1_material" />
+      <geom type="mesh" class="visual" pos="-0.0309827 -0.000199 0.0474" quat="1 1 1 1" mesh="waveshare_mounting_plate_so101_v2" material="waveshare_mounting_plate_so101_v2_material" />
+      <site group="3" name="baseframe" pos="0 0 0" quat="1 0 0 0" />
+      <body name="shoulder" pos="0.0388353 0 0.0624" quat="0 0 -1 0">
+        <joint axis="0 0 1" name="shoulder_pan" type="hinge" range="-1.91986 1.91986" class="sts3215" />
+        <inertial pos="-0.0307604 -1.7e-05 -0.0252713" mass="0.100006" fullinertia="8.3759e-05 8.10403e-05 2.39783e-05 7.55525e-08 -1.16342e-06 1.54663e-07" />
+        <geom type="mesh" class="visual" pos="-0.030399 0.000422 -0.0417" quat="1 1 1 -1" mesh="sts3215_03a_v1" material="sts3215_03a_v1_material" />
+        <geom type="box" class="collision" pos="-0.030399 0.000422 -0.0387" quat="1 1 1 -1" size="0.023 0.015 0.01" />
+        <geom type="mesh" class="visual" pos="-0.067599 -0.0001778 0.01585" quat="1 1 -1 1" mesh="motor_holder_so101_base_v1" material="motor_holder_so101_base_v1_material" />
+        <geom type="box" class="collision" pos="-0.025 0 0.0" quat="1 1 -1 1" size="0.038 0.025 0.02" />
+        <geom type="mesh" class="visual" pos="0.012201 2.2e-05 0.0464" quat="1 -1 0 0" mesh="rotation_pitch_so101_v1" material="rotation_pitch_so101_v1_material" />
+        <body name="upper_arm" pos="-0.0303992 -0.0182778 -0.0542" quat="1 -1 -1 -1">
+          <joint axis="0 0 1" name="shoulder_lift" type="hinge" range="-1.7453293 1.7453293" class="sts3215" />
+          <inertial pos="-0.089847 -0.008382 0.018409" mass="0.103" fullinertia="4.08002e-05 0.000147318 0.000142487 -1.97819e-05 -4.03016e-08 8.97326e-09" />
+          <geom type="mesh" class="visual" pos="-0.11257 -0.0155 0.0187" quat="0 -1 1 0" mesh="sts3215_03a_v1" material="sts3215_03a_v1_material" />
+          <geom type="box" class="collision" pos="-0.06 0 0.02" quat="0 -1 1 0" size="0.01 0.07 0.03" />
+          <geom type="mesh" class="visual" pos="-0.065085 0.012 0.0182" quat="0 1 0 0" mesh="upper_arm_so101_v1" material="upper_arm_so101_v1_material" />
+          <geom type="box" class="collision" pos="-0.12 -0.014 0.0182" quat="0 1 0 0" size="0.01 0.02 0.015" />
+          <body name="lower_arm" pos="-0.11257 -0.028 0" quat="1 0 0 1">
+            <joint axis="0 0 1" name="elbow_flex" type="hinge" range="-1.69 1.69" class="sts3215" />
+            <inertial pos="-0.098070 0.0032438 0.018283" mass="0.104" fullinertia="2.87438e-05 0.000159844 0.00014529 7.41152e-06 1.26409e-06 -4.90188e-08" />
+            <geom type="mesh" class="visual" pos="-0.06485 -0.032 0.0182" quat="0 1 0 0" mesh="under_arm_so101_v1" material="under_arm_so101_v1_material" />
+            <geom type="box" class="collision" pos="-0.05 0 0.0182" quat="0 1 0 0" size="0.07 0.01 0.03" />
+            <geom type="mesh" class="visual" pos="-0.06485 -0.032 0.018" quat="0 -1 0 0" mesh="motor_holder_so101_wrist_v1" material="motor_holder_so101_wrist_v1_material" />
+            <geom type="box" class="collision" pos="-0.125 0.005 0.018" quat="0 -1 0 0" size="0.023 0.013 0.018" />
+            <geom type="mesh" class="visual" pos="-0.1224 0.0052 0.0187" quat="0 0 1 0" mesh="sts3215_03a_v1" material="sts3215_03a_v1_material" />
+            <body name="wrist" pos="-0.1349 0.0052 0" quat="1 0 0 -1">
+              <joint axis="0 0 1" name="wrist_flex" type="hinge" range="-1.658063 1.658063" class="sts3215" />
+              <inertial pos="-0.000103312 -0.0386143 0.0281156" mass="0.079" fullinertia="3.68263e-05 2.5391e-05 2.1e-05 1.7893e-08 -5.28128e-08 3.6412e-06" />
+              <geom type="mesh" class="visual" pos="0 -0.0424 0.0306" quat="1 1 1 -1" mesh="sts3215_03a_no_horn_v1" material="sts3215_03a_no_horn_v1_material" />
+              <geom type="box" class="collision" pos="0 -0.0424 0.0256" quat="1 1 1 -1" size="0.029 0.015 0.018" />
+              <geom type="mesh" class="visual" pos="0 -0.028 0.0181" quat="1 -1 -1 -1" mesh="wrist_roll_pitch_so101_v2" material="wrist_roll_pitch_so101_v2_material" />
+              <geom type="box" class="collision" pos="0 -0.02 0.0191" quat="1 -1 -1 -1" size="0.027 0.01 0.03" />
+              <body name="gripper" pos="5.55112e-17 -0.0611 0.0181" quat="0.0172091 -0.0172091 0.706897 0.706897">
+                <joint axis="0 0 1" name="wrist_roll" type="hinge" range="-2.7438473 2.8412063" class="sts3215" />
+                <inertial pos="0.000214 0.000245 -0.025187" mass="0.087" fullinertia="2.75087e-05 4.33657e-05 3.45059e-05 -3.35241e-07 -5.7352e-06 -5.17847e-08" />
+                <geom type="mesh" class="visual" pos="0.0077 0.0001 -0.0234" quat="1 -1 0 0" mesh="sts3215_03a_v1" material="sts3215_03a_v1_material" />
+                <geom type="mesh" class="visual" pos="0 -0.000218 0.00095" quat="0 1 0 0" mesh="wrist_roll_follower_so101_v1" material="wrist_roll_follower_so101_v1_material" />
+                <geom type="box" class="collision" pos="0 -0.000218 0.00095" quat="0 1 0 0" size="0.01 0.01 0.018" />
+                <geom name="fixed_jaw_box1" class="collision_gripper" type="box" size="0.0325 0.015 0.015" pos="-0.0025 0 -0.022" />
+                <geom name="fixed_jaw_box2" class="collision_gripper" type="box" size="0.01 0.015 0.005" pos="-0.024 0 -0.04" />
+                <geom name="fixed_jaw_sph_tip1" class="collision_gripper" type="sphere" size="0.00075" pos="-0.0081 0 -0.101" />
+                <geom name="fixed_jaw_sph_tip2" class="collision_gripper" type="sphere" size="0.00075" pos="-0.0081 0.0035 -0.0975" />
+                <geom name="fixed_jaw_sph_tip3" class="collision_gripper" type="sphere" size="0.00075" pos="-0.0081 -0.0035 -0.0975" />
+                <geom type="mesh" class="collision_gripper_mesh" pos="0 -0.000218 0.00095" quat="0 1 0 0" mesh="wrist_roll_follower_so101_gripper_part0_v1" />
+                <geom name="fixed_jaw_box3" class="collision_gripper" type="capsule" size="0.0011 0.002" pos="-0.009 0 -0.103" euler="1.57 0 0" />
+                <geom name="fixed_jaw_box4" class="collision_gripper" type="box" size="0.001 0.004 0.004" pos="-0.009 0 -0.0982" />
+                <geom name="fixed_jaw_box5" class="collision_gripper" type="box" size="0.001 0.005 0.006" pos="-0.0108 0 -0.0905" />
+                <geom name="fixed_jaw_box6" class="collision_gripper" type="box" size="0.001 0.009 0.008" pos="-0.0125 0 -0.0727" />
+                <geom name="fixed_jaw_box7" class="collision_gripper" type="box" size="0.001 0.01 0.008" pos="-0.0143 0 -0.053" />
+                <site group="3" name="gripperframe" pos="0.012 -0.000218 -0.098127" quat="1 0 1 0" />
+                <body name="camera_mount">
+                  <camera name="wrist_cam" mode="fixed" pos="-0.00296 0.05436 -0.05310" quat="0.958280 -0.285792 -0.001556 0.004547" fovy="61" />
+                  <geom type="mesh" mass="0.012" class="visual" pos="0 -0.000218 0.00095" quat="0 1 0 0" mesh="wrist_roll_follower_so101_camera_mount" material="wrist_roll_follower_so101_v1_material" />
+                  <geom name="wrist_camera_pcb" type="box" size="0.019 0.019 0.0005" pos="-0.00101 0.05958 -0.04515" quat="0.958280 -0.285792 -0.001556 0.004547" group="2" material="sts3215_03a_v1_material" contype="0" conaffinity="0" />
+                  <geom name="wrist_camera_lens" type="cylinder" size="0.007 0.00475" mass="0" pos="-0.00298 0.05669 -0.04954" quat="0.958280 -0.285792 -0.001556 0.004547" group="1" material="sts3215_03a_v1_material" contype="0" conaffinity="0" />
+                  <geom name="camera_box1" class="collision_gripper" type="box" size="0.015 0.015 0.003" pos="-0.0025 0.03 -0.03" />
+                  <geom name="camera_box2" class="collision_gripper" type="box" size="0.021 0.021 0.003" pos="-0.001 0.06 -0.04" euler="-0.55 0 0" />
+                </body>
+                <body name="moving_jaw_so101_v1" pos="0.0202 0.0188 -0.0234" quat="1 1 0 0">
+                  <joint axis="0 0 1" name="gripper" type="hinge" range="-0.174533 1.7453292" class="sts3215" />
+                  <inertial pos="-0.001575 -0.0300244 0.0192755" mass="0.012" fullinertia="6.61427e-06 1.89032e-06 5.28738e-06 -3.19807e-07 -5.90717e-09 -1.09945e-07" />
+                  <geom type="mesh" class="visual" pos="0 0 0.0189" quat="1 0 0 0" mesh="moving_jaw_so101_v1" material="moving_jaw_so101_v1_material" />
+                  <geom type="mesh" class="collision_gripper_mesh" pos="0 0 0.0189" quat="1 0 0 0" mesh="moving_jaw_so101_gripper_part0_v1" />
+                  <geom type="mesh" class="collision_gripper_mesh" pos="0 0 0.0189" quat="1 0 0 0" mesh="moving_jaw_so101_gripper_part1_v1" />
+                  <geom name="moving_jaw_box1" class="collision_gripper" type="box" size="0.01 0.01 0.015" pos="-0.0 -0.013 0.019" />
+                  <geom name="moving_jaw_sph_tip1" class="collision_gripper" type="sphere" size="0.00075" pos="-0.012 -0.078 0.0192" />
+                  <geom name="moving_jaw_sph_tip2" class="collision_gripper" type="sphere" size="0.00075" pos="-0.012 -0.0745 0.0225" />
+                  <geom name="moving_jaw_sph_tip3" class="collision_gripper" type="sphere" size="0.00075" pos="-0.012 -0.0745 0.0155" />
+                  <geom name="moving_jaw_box2" class="collision_gripper" type="box" size="0.001 0.004 0.004" pos="-0.0113 -0.076 0.01875" />
+                  <geom name="moving_jaw_box3" class="collision_gripper" type="box" size="0.001 0.005 0.006" pos="-0.0093 -0.067 0.01875" />
                 </body>
               </body>
             </body>
@@ -208,50 +244,37 @@
     <map zfar="30" znear=".01" />
   </visual>
   <default>
-    <default class="so_arm100">
-      <joint frictionloss="0.1" armature="0.1" />
-      <position kp="50" dampratio="1" forcerange="-3.5 3.5" />
-      <default class="Rotation">
-        <joint axis="0 1 0" range="-1.92 1.92" />
-      </default>
-      <default class="Pitch">
-        <joint axis="1 0 0" range="-3.32 0.174" />
-      </default>
-      <default class="Elbow">
-        <joint axis="1 0 0" range="-0.174 3.14" />
-      </default>
-      <default class="Wrist_Pitch">
-        <joint axis="1 0 0" range="-1.66 1.66" />
-      </default>
-      <default class="Wrist_Roll">
-        <joint axis="0 1 0" range="-2.79 2.79" />
-      </default>
-      <default class="Jaw">
-        <joint axis="0 0 1" range="-0.174 1.75" />
-      </default>
+    <default class="so101">
+      <joint damping="1" frictionloss="0.1" armature="0.005" />
+      <position kp="50" />
       <default class="visual">
-        <geom type="mesh" contype="0" conaffinity="0" density="0" group="2" material="white" />
-        <default class="motor_visual">
-          <geom material="black" />
-        </default>
+        <geom type="mesh" contype="0" conaffinity="0" group="2" />
       </default>
       <default class="collision">
-        <geom group="3" type="mesh" material="white" />
-        <default class="finger_collision">
-          <geom type="box" solimp="2 1 0.01" solref="0.01 1" friction="1 0.005 0.0001" />
-        </default>
+        <geom group="3" condim="3" />
+      </default>
+      <default class="collision_gripper">
+        <geom group="3" condim="6" friction="1 5e-3 5e-4" solref="0.01 1" priority="1" rgba="1.0 0 0 1.0" mass="0" />
+      </default>
+      <default class="collision_gripper_mesh">
+        <geom group="4" condim="6" friction="1 5e-3 5e-4" solref="0.01 1" priority="1" rgba="1.0 0 0 1.0" mass="0" />
       </default>
     </default>
+    <default class="sts3215">
+      <geom contype="0" conaffinity="0" />
+      <joint damping="0.60" frictionloss="0.052" armature="0.028" />
+      <position kp="998.22" kv="2.731" forcerange="-2.94 2.94" />
+    </default>
+    <default class="backlash">
+      <joint damping="0.01" frictionloss="0" armature="0.01" limited="true" range="-0.0087267 0.0087267" />
+    </default>
   </default>
-  <contact>
-    <exclude body1="Base" body2="Rotation_Pitch" />
-  </contact>
   <actuator>
-    <position class="Rotation" name="Rotation" joint="Rotation" inheritrange="1" />
-    <position class="Pitch" name="Pitch" joint="Pitch" inheritrange="1" />
-    <position class="Elbow" name="Elbow" joint="Elbow" inheritrange="1" />
-    <position class="Wrist_Pitch" name="Wrist_Pitch" joint="Wrist_Pitch" inheritrange="1" />
-    <position class="Wrist_Roll" name="Wrist_Roll" joint="Wrist_Roll" inheritrange="1" />
-    <position class="Jaw" name="Jaw" joint="Jaw" inheritrange="1" />
+    <position class="sts3215" name="shoulder_pan" joint="shoulder_pan" ctrlrange="-1.91986 1.91986" />
+    <position class="sts3215" name="shoulder_lift" joint="shoulder_lift" ctrlrange="-1.74533 1.74533" />
+    <position class="sts3215" name="elbow_flex" joint="elbow_flex" ctrlrange="-1.69 1.69" />
+    <position class="sts3215" name="wrist_flex" joint="wrist_flex" ctrlrange="-1.65806 1.65806" />
+    <position class="sts3215" name="wrist_roll" joint="wrist_roll" ctrlrange="-2.74385 2.84121" />
+    <position class="sts3215" name="gripper" joint="gripper" ctrlrange="-0.17453 1.74533" />
   </actuator>
 </mujoco>

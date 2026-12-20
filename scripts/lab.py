@@ -17,7 +17,8 @@ EXAMPLE = ROOT / "scenes/example.xml"
 MINE = ROOT / "scenes/my_scene.xml"
 KIT = ROOT / "mujoco-sampler"
 ROOM = KIT / "my_room.xml"
-ARM = ROOT / "robots/trs_so_arm100"
+ARM = ROOT / "robots/robotstudio_so101"
+ARM_BASE = "base"
 ITEMS = ("hammer", "driver", "dino", "truck")
 # Centre x and top z in the two supplied table models, in metres.
 TABLES = {"living_room": (-0.25, 0.43676), "kitchen": (0, 0.80)}
@@ -90,7 +91,7 @@ def basic(stage):
 
 
 def attach_arm(root, x, z):
-    """Use the bundled Menagerie model. The host uses degrees, the arm uses radians."""
+    """Use the bundled Menagerie SO-101. The host uses degrees, the arm uses radians."""
     # Use radians for the imported joint ranges and convert the host orientation.
     for node in root.iter():
         if node.get("euler"):
@@ -101,14 +102,23 @@ def attach_arm(root, x, z):
                 ),
             )
     root.insert(0, ET.Element("compiler", angle="radian"))
-    robot = ET.parse(ARM / "so_arm100.xml").getroot()
+    robot = ET.parse(ARM / "so101.xml").getroot()
+    default = robot.find("default")
+    # Keep the arm's mesh setting on the arm meshes only, not on the room objects.
+    hull = default.find("mesh")
+    default.remove(hull)
     for mesh in robot.findall("asset/mesh"):
-        mesh.set("file", "../robots/trs_so_arm100/assets/" + mesh.get("file"))
+        mesh.set("file", f"../robots/{ARM.name}/assets/" + mesh.get("file"))
+        mesh.attrib.setdefault("maxhullvert", hull.get("maxhullvert"))
     root.find("asset").extend(robot.find("asset"))
     for tag in ("default", "contact", "actuator"):
-        root.append(robot.find(tag))
+        if robot.find(tag) is not None:
+            root.append(robot.find(tag))
     base = robot.find("worldbody/body")
+    # Stand beside the object and face it. At zero angles the arm is upright.
+    yaw = math.atan2(-0.24, 0.21)
     base.set("pos", f"{x - 0.21:.5g} .24 {z}")
+    base.set("quat", f"{math.cos(yaw / 2):.6g} 0 0 {math.sin(yaw / 2):.6g}")
     root.find("worldbody").append(base)
 
 
@@ -126,11 +136,16 @@ def build(room, item, arm, dest=ROOM):
                 or element.get("name") == "material_0"
             ):
                 assets.remove(element)
+    else:
+        # Put the object on the table top, just above it, instead of dropping it.
+        body = world.find(f"body[@name='{item}']")
+        bx, by, _ = body.get("pos").split()
+        body.set("pos", f"{bx} {by} {z + 0.005:.5f}")
     if arm:
         attach_arm(root, x, z)
     root.find("statistic").attrib.update(center=f"{x} 0 {z + 0.09:.5f}", extent="1.18")
     root.find("visual/global").attrib.update(azimuth="174", elevation="-23")
-    root.set("model", f"{room} {item or 'empty'}" + (" SO-ARM100" if arm else ""))
+    root.set("model", f"{room} {item or 'empty'}" + (" SO-101" if arm else ""))
     write_checked(root, dest)
 
 
@@ -142,7 +157,7 @@ def verify_room(path, expected=None, require_arm=False):
         len(parts) not in (2, 3)
         or parts[0] not in TABLES
         or parts[1] not in ("empty", *ITEMS)
-        or parts[2:] not in ([], ["SO-ARM100"])
+        or parts[2:] not in ([], ["SO-101"])
     ):
         raise ValueError(
             "지원하는 조합인지 확인하세요. 외부 애셋에는 별도 검사가 필요합니다."
@@ -157,11 +172,11 @@ def verify_room(path, expected=None, require_arm=False):
     names = {m.body(i).name: i for i in range(m.nbody)}
     if set(names).intersection(ITEMS) != ({item} if item else set()):
         raise ValueError("선택한 물체 또는 이름을 확인하세요.")
-    if arm != ("Base" in names):
+    if arm != (ARM_BASE in names):
         raise ValueError("선택한 로봇팔이 실제 장면과 일치하지 않습니다.")
     table = "table" if room == "kitchen" else "living_room_table_col"
     tables = {v for k, v in names.items() if k == table}
-    base = names.get("Base")
+    base = names.get(ARM_BASE)
     if not tables or (
         base is not None and (m.body_parentid[base] != 0 or m.body_jntnum[base] != 0)
     ):
@@ -259,7 +274,7 @@ def save(which, replace):
             for f in ("README.md", "LIBERO-LICENSE.txt", "GSO-MJCF-LICENSE.txt"):
                 shutil.copy2(KIT / f, work / ("SOURCES.md" if f == "README.md" else f))
             if (work / "robots").exists():
-                shutil.copy2(ARM / "LICENSE", work / "SO-ARM100-LICENSE.txt")
+                shutil.copy2(ARM / "LICENSE", work / "SO-101-LICENSE.txt")
                 shutil.copy2(ROOT / "robots" / "SOURCE.md", work / "ROBOT.md")
         entry = work / source.name
         write_checked(tree, entry)

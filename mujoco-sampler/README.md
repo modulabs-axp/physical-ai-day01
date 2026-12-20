@@ -23,6 +23,6 @@ MuJoCo가 설치된 Python 환경이라면 이 폴더에서 다음 예시를 실
 - 소방차 장난감 https://github.com/kevinzakka/mujoco_scanned_objects/tree/6ff8d275cebfd5b47e49685e3cfbe64b20e49a3c/models/FIRE_TRUCK
 - 공룡 장난감 https://github.com/kevinzakka/mujoco_scanned_objects/tree/6ff8d275cebfd5b47e49685e3cfbe64b20e49a3c/models/Dino_3
 
-## 로봇팔과 거실을 합친 시연 장면
+## 로봇팔과 거실을 합친 예시 장면
 
-수업 폴더에 있는 demo_arm.xml은 거실과 망치를 바탕으로 SO-ARM100을 탁자 위에 배치했습니다. 상위 폴더의 robots/trs_so_arm100/assets 파일도 필요합니다. 출처와 변경점은 robots/SOURCE.md에 있습니다. 이 파일은 원래 8개 장면 외에 추가한 강사용 예시입니다.
+수업 폴더에 있는 demo_arm.xml은 거실과 망치를 바탕으로 SO-101 로봇팔을 탁자 위에 배치했습니다. 망치는 탁자 위에 올려놓았습니다. 상위 폴더의 robots/robotstudio_so101/assets 파일도 필요합니다. 출처와 변경점은 robots/SOURCE.md에 있습니다. 이 파일은 원래 8개 장면 외에 추가한 완성 예시입니다.

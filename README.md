@@ -1,6 +1,6 @@
 # 로봇 앞 상자를 50cm에서 30cm로 옮기기
 
-바퀴 로봇 앞에 놓인 상자의 위치와 질량을 바꿔 봅니다. 그다음 공간, 물체, 로봇팔을 골라 나만의 환경을 저장합니다.
+바퀴 로봇 앞에 놓인 상자의 위치를 바꿔 봅니다. 그다음 공간, 물체, 로봇팔을 골라 나만의 환경을 저장합니다.
 
 ## 어디서 시작할까요?
 
@@ -27,9 +27,8 @@
 |---|---|
 | 원본을 보존하고 내 장면에 눈금과 좌표축을 표시해 줘. | `scenes/my_scene.xml`과 10cm 간격 눈금 |
 | 눈금은 그대로 두고 상자를 로봇 앞 30cm로 옮겨 줘. | `outputs/my_scene.json`의 `delta_x_m` |
-| 질량만 100g으로 바꾸고 전후의 첫 접촉 시각을 비교해 줘. | `mass_kg`와 `floor_contact_s` |
 | 기본 실험을 my_env/basic에 저장해 줘. | 저장된 XML과 실행 안내 |
-| 거실 탁자에서 망치를 떨어뜨리고 옆에 SO-ARM100을 고정해 줘. | `mujoco-sampler/my_room.xml`, `outputs/my_room.json` |
+| 거실 탁자에 망치를 올려놓고 옆에 SO-101 로봇팔을 고정해 줘. | `mujoco-sampler/my_room.xml`, `outputs/my_room.json` |
 | 맞춤 장면을 my_env/custom에 저장하고 이 폴더만으로 열리는지 확인해 줘. | 원본 폴더 밖에서도 실행 가능한 묶음 |
 
 **자유 실습** — [애셋 갤러리](mujoco-sampler/index.html)를 로컬 브라우저에서 열어 보세요. 거실·주방 중 한 곳과 망치·십자드라이버·소방차·공룡 중 하나를 선택합니다. 팔은 선택 사항입니다. [완성 예시](mujoco-sampler/demo_arm.xml)에는 로봇팔이 포함되어 있습니다.
@@ -46,6 +45,6 @@
 
 ## 자료와 사용 범위
 
-[장면과 물체의 원본 및 라이선스](mujoco-sampler/README.md) · [SO-ARM100 출처와 변경 사항](robots/SOURCE.md) · [로봇 모델 라이선스](robots/trs_so_arm100/LICENSE)
+[장면과 물체의 원본 및 라이선스](mujoco-sampler/README.md) · [SO-101 출처와 변경 사항](robots/SOURCE.md) · [로봇 모델 라이선스](robots/robotstudio_so101/LICENSE)
 
-물체 질량은 실습을 위한 설정입니다. 시뮬레이션 수업용으로만 사용하세요. 로봇팔 학습은 별도의 SO-ARM100 도달 과제를 사용합니다.
+물체 질량은 실습을 위한 설정입니다. 시뮬레이션 수업용으로만 사용하세요. 로봇팔 학습은 별도의 SO-101 도달 과제를 사용합니다.
