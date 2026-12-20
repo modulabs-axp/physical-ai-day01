@@ -5,7 +5,7 @@
 ## 어디서 시작할까요?
 
 - **내 PC에서 환경 만들기** — [실습 교재](notebooks/mujoco-workbook.ipynb)를 읽고, 요청문을 ChatGPT 데스크톱 앱의 Codex에 한 번에 하나씩 입력하세요. 아래에 짧은 진행 순서도 있습니다.
-- **Colab에서 학습만 해보기** — [로봇팔 학습 노트북](notebooks/arm-training.ipynb)을 내려받아 [Google Colab](https://colab.research.google.com/)에서 업로드하세요. 이 실습은 별도로 시작할 수 있습니다.
+- **Colab에서 학습만 해보기** — [로봇팔 학습 노트북](notebooks/arm-training.ipynb)을 내려받아 [Google Colab](https://colab.research.google.com/)에서 업로드하세요. 2부에서 저장한 내 장면(`my_env/custom/my_room.xml`)을 불러와 그 방에서 학습합니다. 저장한 장면이 없으면 수업 예시 장면으로 따로 시작할 수 있습니다.
 
 ## 실습 폴더 열기
 
@@ -41,7 +41,7 @@
 
 ## 로봇팔 학습 예시 다시 보기
 
-[실행 예시 ZIP](examples/arm-results.zip)을 풀고 브라우저에서 `training.html`을 열면 학습 전과 여섯 번의 업데이트를 비교할 수 있습니다. `replay.html`은 저장한 가중치로 세 목표를 향해 움직이는 장면입니다. `policy.npz`를 Colab에 올려 학습용 노트북의 ‘다음에 학습을 건너뛰고 재생만 하려면’ 순서를 따라 해도 됩니다.
+[실행 예시 ZIP](examples/arm-results.zip)은 수업 예시 장면(주방 · 소방차)에서 학습한 결과입니다. 압축을 풀고 브라우저에서 `training.html`을 열면 학습 전과 여섯 번의 업데이트를 비교할 수 있습니다. `replay.html`은 저장한 가중치로 세 목표를 향해 움직이는 장면입니다. `policy.npz`를 Colab에 올려 학습용 노트북의 ‘다음에 학습을 건너뛰고 재생만 하려면’ 순서를 따라 해도 됩니다.
 
 ## 자료와 사용 범위
 
