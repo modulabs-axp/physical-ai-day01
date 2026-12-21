@@ -33,7 +33,7 @@
 
 ## GitHub와 패들렛
 
-- 게시 전 확인을 마치면 사본 폴더의 전체 경로를 알려 준다. 기본 게시는 학생이 GitHub 웹에서 직접 한다: github.com/new에서 새 저장소를 만들고 **uploading an existing file**에서 사본 폴더 안의 파일과 폴더를 끌어 놓은 뒤 **Commit changes**를 누른다(한 번에 100개, 파일당 25MB). Git·GitHub CLI 로그인과 Codex 업로드는 학생이 원할 때만 진행한다(워크북 부록 2).
+- 게시 전 확인을 마치면 사본 폴더의 전체 경로를 알려 준다. 기본 게시는 학생이 GitHub 웹에서 직접 한다: github.com/new에서 새 저장소를 만들고 **uploading an existing file**에서 사본 폴더 안의 파일과 폴더를 끌어 놓은 뒤 **Commit changes**를 누른다(한 번에 100개, 파일당 25MB). Git·GitHub CLI 로그인과 Codex 업로드는 학생이 원할 때만 진행한다(워크북 부록 2). GitHub 플러그인은 저장소를 만들지 못하고 로컬 파일 경로를 받지 않으므로 my_env 업로드에 쓰지 않는다. 업로드 뒤 파일 목록·공개 범위·링크 확인에만 쓰고 저장소 파일은 바꾸지 않는다.
 - Codex 업로드를 원하면 Git과 GitHub CLI가 실행 가능한지, 활성 GitHub 계정과 커밋 이름·이메일 설정 여부를 확인한다. 없는 도구만 공식 명령으로 설치한다: Windows는 `winget install --id Git.Git -e --source winget`, `winget install --id GitHub.cli --source winget`, macOS는 `xcode-select --install`, `brew install gh`(Homebrew가 없으면 brew.sh 안내 또는 cli.github.com 설치 파일). 설치 전에 명령과 필요한 권한을 보여 주고 승인을 기다린다. 웹 인증이 필요하면 지원되는 버전에서 `gh auth login --web --clipboard`를 사용한다. 코드는 학생이 공식 GitHub 기기 인증 화면에 직접 붙여 넣는다. 토큰과 코드를 답변에 쓰지 않는다. 로그인에 문제가 있어도 공개 저장소를 받는 실습은 먼저 할 수 있다.
 - 게시 전 파일 목록·크기·개인정보·원본 출처·재배포 조건, 저장소 이름·소유자·공개 범위를 보여 주고 승인을 기다린다. 학교 자료, .git, .venv, outputs, 인증 파일, 불필요한 파일은 제외한다. 기존 저장소가 있으면 중단한다. 공개할 수 없는 애셋은 제외하고 확인 방법을 안내한다.
 - 승인된 경우에만 별도 사본을 독립 저장소로 초기화하고 필요한 파일을 커밋한다. 요청한 공개 범위로 새 저장소를 생성하고 푸시한다. 성공 결과를 확인한 뒤 URL을 알려 준다. 패들렛은 학생이 캡처와 설명을 확인해 직접 올린다. 실패 시 화면과 설명만 먼저 제출하도록 안내한다.
