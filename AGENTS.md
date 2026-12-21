@@ -19,9 +19,9 @@
 
 ## 공간·사물·팔
 
-- 갤러리는 mujoco-sampler/index.html, 예제는 같은 폴더의 XML이다. 장면의 원본은 그대로 두고 my_room.xml에 작업한다. 기본 입력은 거실 living_room 또는 주방 kitchen, 물체는 empty(없음), hammer(망치), driver(십자드라이버), truck(소방차), dino(공룡)다. 미리 제공된 대상은 다운로드하지 말고 동봉본을 사용한다.
-- 거실 예시는 순서대로 `PY scripts/lab.py room living_room empty`, `PY scripts/lab.py room living_room hammer --update`, `PY scripts/lab.py room living_room hammer --arm --update`. 각 요청마다 한 단계만 수행한다. 상판 0.43676m, 물체는 떨어뜨리지 않고 상판 바로 위(기준점 0.005m)에 올려놓으며, 망치의 실습 질량은 0.45kg이다. 최종 예비 장면은 mujoco-sampler/demo_arm.xml이다.
-- 학생의 새 장면 예시 `PY scripts/lab.py room kitchen truck --arm`. 도구는 해당 원본에서 새로 구성한다. 기존 my_room.xml을 갱신해 달라고 요청한 경우에만 --update를 붙인다. 기존 파일은 outputs/backups에 보관된다. 사용자 수정이 있는 장면은 직접 변경할 줄을 확인하고 다시 만들기 전에 변경점이 유지되는지 확인한다.
+- 갤러리는 mujoco-sampler/index.html, 예제는 같은 폴더의 XML이다. 장면의 원본은 그대로 두고 my_room.xml에 작업한다. 기본 입력은 거실 living_room 또는 주방 kitchen, 물체는 empty(없음), hammer(망치), driver(십자드라이버), truck(소방차 장난감), dino(공룡 장난감)다. 미리 제공된 대상은 다운로드하지 말고 동봉본을 사용한다.
+- 수업 예시는 주방과 소방차 장난감이며 순서대로 `PY scripts/lab.py room kitchen empty`, `PY scripts/lab.py room kitchen truck --update`, `PY scripts/lab.py room kitchen truck --arm --update`. 각 요청마다 한 단계만 수행한다. 주방 상판은 0.80m(거실 0.43676m), 물체는 떨어뜨리지 않고 상판 바로 위(기준점 0.005m)에 올려놓으며, 소방차 장난감의 실습 질량은 0.18kg(망치 0.45kg)이다. 최종 예비 장면은 mujoco-sampler/demo_arm.xml이다.
+- 다른 조합은 이름만 바꾼다. 예: `PY scripts/lab.py room living_room hammer --arm`. 도구는 해당 원본에서 새로 구성한다. 기존 my_room.xml을 갱신해 달라고 요청한 경우에만 --update를 붙인다. 기존 파일은 outputs/backups에 보관된다. 사용자 수정이 있는 장면은 직접 변경할 줄을 확인하고 다시 만들기 전에 변경점이 유지되는지 확인한다.
 - 결과는 outputs/my_room.json이다. 첫 줄의 model 이름은 공간과 물체, 로봇팔 조합을 검사하는 기준이므로 좌표 편집 때 유지한다. 사용자 편집 뒤에는 `PY scripts/lab.py verify-room`으로 확인한다. 1초 후 탁자와 접촉했는지, 처음 닿은 시각, 로봇 포함 여부, 로봇과 물체 사이의 접촉과 passed를 알려 준다. 빈 방에는 물체 수치가 없다. 팔은 robots/robotstudio_so101의 SO-101이며 고정된 베이스와 관절을 가진다. 관절이 모두 0이면 위팔이 서고 아래팔이 물체 쪽을 향한 자세다. 잡기 동작은 수행하지 않는다.
 - 외부 모델은 원본 주소와 사용 조건, 필요한 메시·텍스처, 크기·단위, 충돌 형상, 관절과 이름 중복을 먼저 확인한다. 자료만 가져오고 외부 실행 파일은 실행하지 않는다. 기본 검사는 위 모델에만 맞춰져 있다. 다른 모델은 전용 검사와 내보내기 범위가 필요하며 단순 로드와 과제 성공을 구분한다.
 

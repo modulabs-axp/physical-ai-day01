@@ -3,7 +3,7 @@
 
 MuJoCo가 설치된 Python 환경이라면 이 폴더에서 다음 예시를 실행합니다.
 
-    python -m mujoco.viewer --mjcf=kitchen_hammer.xml
+    python -m mujoco.viewer --mjcf=kitchen_truck.xml
 
 프로젝트의 가상환경을 써도 됩니다. check_scene.py는 로봇과 상자용이므로 이 장면에는 사용하지 않습니다. 개별 XML과 lib, gso 폴더의 상대 경로를 유지하세요. results.json은 MuJoCo 3.16.0에서 1초씩 실행한 측정값입니다. first_contact_s는 처음으로 접촉이 관측된 계산 단계의 시작 시각입니다. final_z_m은 물체의 기준점 높이입니다.
 
@@ -23,6 +23,6 @@ MuJoCo가 설치된 Python 환경이라면 이 폴더에서 다음 예시를 실
 - 소방차 장난감 https://github.com/kevinzakka/mujoco_scanned_objects/tree/6ff8d275cebfd5b47e49685e3cfbe64b20e49a3c/models/FIRE_TRUCK
 - 공룡 장난감 https://github.com/kevinzakka/mujoco_scanned_objects/tree/6ff8d275cebfd5b47e49685e3cfbe64b20e49a3c/models/Dino_3
 
-## 로봇팔과 거실을 합친 예시 장면
+## 로봇팔과 주방을 합친 예시 장면
 
-수업 폴더에 있는 demo_arm.xml은 거실과 망치를 바탕으로 SO-101 로봇팔을 탁자 위에 배치했습니다. 망치는 탁자 위에 올려놓았습니다. 상위 폴더의 robots/robotstudio_so101/assets 파일도 필요합니다. 출처와 변경점은 robots/SOURCE.md에 있습니다. 이 파일은 원래 8개 장면 외에 추가한 완성 예시입니다.
+수업 폴더에 있는 demo_arm.xml은 주방과 소방차 장난감을 바탕으로 SO-101 로봇팔을 탁자 위에 배치했습니다. 소방차 장난감은 탁자 위에 올려놓았습니다. 상위 폴더의 robots/robotstudio_so101/assets 파일도 필요합니다. 출처와 변경점은 robots/SOURCE.md에 있습니다. 이 파일은 원래 8개 장면 외에 추가한 완성 예시입니다.
